@@ -1,0 +1,9 @@
+eReaderDS 中文版 (unofficial zh-CN derivative)
+
+Base: eReaderDS v1.28.1 by casualducko, MIT License.
+Original project: https://github.com/casualducko/eReaderDS
+Localized code and translation layer: Copyright (c) 2026 xuxi0125, MIT License.
+Language data, interface rendering adjustments and Noto Sans CJK SC fallback are modifications, not endorsed by the original author.
+The original eReaderDS license and all third-party notices are retained in this LICENSES directory.
+The bundled ui-cjk.otf is unmodified Noto Sans CJK SC Regular from https://github.com/notofonts/noto-cjk, SIL OFL 1.1; see NotoSansCJK-OFL.txt.
+The upstream in-app signed updater is disabled in this fork; updates are provided by BananaOS Store from the fork's GitHub Releases.

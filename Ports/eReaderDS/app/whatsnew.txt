@@ -1,0 +1,416 @@
+# What's new, newest first, shown in Settings → Help & About.
+# "v" lines start a version; every other line is one change, in plain words.
+# Add the new version's lines at the top with each release.
+
+v1.28.1
+In Get Books you can now remove a catalog you added. Select it and press Y, or tap Remove on its row, then confirm.
+When you continue reading from another device, the question now names that device correctly (for example "Surface Duo" or "Mac") instead of always saying RG DS Plus. This shows once the other device has the new version.
+
+v1.28.0
+Sync your themes between your devices. In Themes, tap Custom, then Sync. On your first device choose Start syncing, and on your other devices choose Join with a code and type the code it shows. You pick what to add, upload or delete, and nothing changes until you press Sync now.
+When something goes wrong on the Get More Fonts, Get Books, Calibre and Send Books screens, there is now a Try again button, so you no longer have to leave and come back.
+The list of hidden themes now looks like a button, and the Night Mode theme page's title no longer runs into the filter names.
+
+v1.27.13
+On the Surface Duo, press volume down and then volume up to turn touch off, so you can hold the phone in bed without turning the page by accident. Do the same again to turn it back on. The volume buttons still turn pages meanwhile.
+
+v1.27.12
+If an update fails because the device's clock is wrong, the update screen now says so and shows the date the device thinks it is.
+
+v1.27.11
+On Android, tap with two fingers to open Settings while reading, so you don't have to swipe up from the bottom edge (which Android also uses to close apps).
+On Android, tap with three fingers to put eReaderDS in the background, like pressing Home.
+
+v1.27.10
+New font: Libron, the goated e-reader font. Get it from Get More Fonts.
+On Android, your own fonts and fonts from Get More Fonts now show up.
+On Android, the update screen now says what to do if Google Play Protect blocks an update: choose Install anyway.
+
+v1.27.9
+On the Surface Duo, pinching with one finger on each page changes the text size smoothly.
+On BananaOS, a stray space or note after the time zone setting no longer upsets the clock.
+
+v1.27.8
+On Android, shortcuts and launchers that opened eReaderDS by its old name work again after the last update.
+If you close Android's "install this update?" message without answering, the update screen now has an Ask again button instead of getting stuck.
+
+v1.27.7
+On the Surface Duo, the volume buttons turn pages: volume down for the next page, volume up for the previous one.
+
+v1.27.6
+On Android, tilting the phone no longer turns pages by itself.
+On the Surface Duo, turning the phone keeps the two-page spread instead of switching to the "open your Duo" message.
+
+v1.27.5
+On the Surface Duo, you can now touch the left screen too: tap or swipe to turn pages, and hold a word to look it up.
+On Android, the app icon now fits the shape your launcher uses for icons.
+
+v1.27.4
+On BananaOS 0.4.2 and later, eReaderDS uses BananaOS's own screen driver, which is just as smooth.
+
+v1.27.3
+On BananaOS, the eReaderDS icon now shows in the Ports menu.
+On BananaOS, the clock now shows your local time instead of UTC.
+
+v1.27.2
+Search in a book is more forgiving: curly or straight quotes, any kind of dash, and accented capitals no longer stop a word or phrase from being found ("I'm a widow" now finds I’m a widow).
+
+v1.27.1
+Clearer wording on the update screen and the first-run setup screens, split into short paragraphs.
+
+v1.27.0
+Now runs on BananaOS, on both screens at a smooth 60 frames a second, page turns included.
+
+v1.26.1
+On the Surface Duo, the screen that asks you to open the phone now shows the eReaderDS logo and colours, like the opening screen on the handheld.
+
+v1.26.0
+Now on the Microsoft Surface Duo: span eReaderDS across both screens and read like a book, with sharp text on each screen and everything by touch. It's the same Android download as GammaOS's.
+Brightness in Settings says System until you pick a level, instead of 0%.
+
+v1.25.0
+Add a catalog right on the device: in Get Books, choose Add a Catalog, type your server's address (like 192.168.1.20:8080) and it's checked before it's saved. It asks for a user name and password if the server needs one, and for a name at the end. No more editing a file.
+
+v1.24.0
+Magnifier turns pages: in a comic, push left or right at the edge of the page and the next (or previous) page opens, still enlarged. You no longer have to close the magnifier to turn.
+Updates are double-checked before they're installed, and a download that doesn't match is stopped with a message.
+Sending books over Wi-Fi only takes books sent from the page the reader shows. Sync servers out on the internet need https://, and a wrong sync password no longer makes closing a book wait for the server.
+Calibre only takes books it was offered (EPUB and text), and checks there is room first.
+Back Up & Restore tells you a full backup includes your saved logins, so you keep it private.
+Smoother page flips and comics, and less memory held after you leave a screen.
+Fix: opening another book while the magnifier was still loading could crash.
+Fix: if a comic page can't be decoded, it says "This page can't be shown" instead of trying again forever.
+Fix: letters like š, œ and ž were missing from some older books.
+Fix: a book with a badly made style sheet or package file can no longer hang the library when it starts.
+Fix: a comic with a damaged picture header no longer loses its page sizes, and the dictionary finds words joined by dashes.
+Fix: a file with an unusual name no longer breaks the Wi-Fi sending page.
+
+v1.23.2
+A new opening screen: the eReaderDS logo on a deep blue, the same on every device, instead of a white flash while the app loads. It also appears a little sooner now.
+
+v1.23.0
+The battery shows a charging bolt whenever it's plugged in, at any level, and the icon follows plugging in and unplugging without waiting for a page turn.
+eReaderDS opens straight to your theme's page colour instead of flashing white for a moment.
+Return to your synced place: if you send your place, then page back and reopen the book, it offers to jump back to where you synced.
+Sync questions wait until you're reading instead of appearing over the keyboard or another screen, and tapping away from one keeps your place here.
+Jump to % now counts as your place for sync, so Sync with KOReader sends it instead of pulling you back.
+Send Books checks the SD card has room before copying, so a full card is caught up front.
+Calibre recovers if the computer sleeps or Wi-Fi drops mid-transfer, instead of waiting forever.
+Plain text (.txt) files with a paragraph on each line, or with a stray byte, read correctly now.
+Some older or unusually made EPUBs open and show their Contents when they didn't before.
+
+v1.22.0
+Collections: make your own groups of books ("To read", "Favourites"...). In My Books, press Y on a book and choose Add to Collection. Tap the line under My Books (or Y → Jump to Collection) to see just one.
+Book Details: press Y on a book in My Books to see its description, publisher, publication date, file size and where it is on the SD card. Handy in a big library.
+Bookmarks and Highlights has a Notes filter, for the highlights you've written a note on.
+The keyboard for a highlight's note says Save, not Search.
+Long lists of choices show a page at a time, with More... at the end.
+Fix: Get Books knows the books you already have that are hidden as finished.
+
+v1.21.0
+Notes on highlights: hold a highlighted word (or press Select on it) and choose Note to type one. Notes show in the Bookmarks and Highlights list and in the highlights file for your computer.
+Each highlight can have its own colour: Yellow, Green, Blue, Pink or Subtle (choose Colour on it). Others follow the colour in Settings.
+Manga (BETA): the magnifier opens without a pause, even on big scans, and turning past the last page only goes on to the next volume of the same series.
+Safer saving: your reading places survive a sudden power-off, and backups and restores can't be cut short by a library refresh.
+Restoring a backup keeps the books you already have, and a copy of your settings is always kept to undo it.
+Lower memory use and less battery drain on long reading sessions.
+Many smaller fixes from a full review.
+
+v1.20.1
+Manga (BETA) is better at telling which way a comic reads: from its details, its language, manhwa and webtoons (left to right), manga publishers, Japanese names, or a folder called Manga.
+The first time a comic opens, a note says which way it's reading and where to change it.
+Back up: when the SD card hasn't room for an Everything backup, it says so before starting, and offers to delete your oldest Everything backups to make room.
+
+v1.20.0
+Manga support (BETA): read manga and comics (.cbz files) with a page on each screen, like an open book. Put them in the Ebook folder like any book.
+Manga reads right to left: turn with left, or tap the left half. It's set from the comic itself or its publisher's name; change it in Settings → Reading direction.
+Two-page spreads fill both screens, meeting in the middle.
+The magnifier: press Y, or hold a page, to enlarge the small print in speech bubbles.
+My Books has a Manga section with covers, in series and volume order ("One-Punch Man, Vol. 1").
+At the end of a volume, turn the page again to open the next one.
+Tap the top edge of the screen to see which page you're on; bookmarks show their page too.
+Pages load in the background, so turning stays quick even with big scans.
+Comics with WebP pictures, and .cbr files, aren't supported yet.
+The Help page now mentions holding and dragging over words to highlight them.
+
+v1.19.0
+New theme editor: make your own themes. Choose the page and text colours with Brightness, Warmth and Tint, starting from a light or dark template, or copy any theme and change it. Themes are now grouped as All, Light, Dark and Custom.
+Highlight by touch: hold a word to look it up, or hold and drag to choose words. Start Highlight, Save Highlight and Remove Highlight buttons do the rest.
+Back Up & Restore, in Settings: save your settings, places, bookmarks, highlights and themes (or everything, with your books), and restore them here or on another system.
+Swipe up from the bottom of the touchscreen to open Settings.
+Highlight colours: Yellow, Green, Blue, Pink or Subtle, in Settings → Reading & Device. On dark themes highlights can be Muted or Bright.
+Reset eReaderDS starts fresh but keeps your books. A backup is made first, so Restore can undo it.
+Hide themes you don't use; Hidden Themes brings them back, one at a time or all at once.
+A highlight over several lines is now one block of colour.
+The button hints at the bottom of the touchscreen are bigger, and you can tap them.
+Sync asks less: your place is sent by itself unless another device has a newer one, and then it says which device.
+Pictures are dimmed on dark themes (you can turn this off).
+The word cursor (Y) goes round from the top line to the bottom of the same page, and back.
+A brighter start: 50% on the stock firmware, 60% on ROCKNIX.
+Messages are shorter and stay up as long as they take to read.
+Lots of fixes from a full review: fewer crashes and safer saving.
+
+v1.18.0
+Connect to Calibre: in Get Books, eReaderDS works as a Calibre wireless device. Start the wireless device connection in Calibre, then send books to eReaderDS as to any e-reader; Calibre shows which are on it and can delete them.
+If Calibre isn't found by itself, save its computer (with a name like Home or Work) under Computers & Password.
+Opening a new book no longer asks to send your place to the sync server at 0%.
+
+v1.17.1
+eReaderDS uses less memory for fonts, so page turns stay smooth on GammaOS.
+
+v1.17.0
+eReaderDS now runs on GammaOS too, on both screens: install the Android app from the release page (see the README for the steps).
+My Books moves smoothly, even with many covers, and a book says "Opening…" while it opens.
+My Books is now the first row in Settings, with how many books you have.
+No more little boxes for unusual characters: Russian, Greek, special spaces and symbols show properly, and stray hyphens in the middle of words are gone.
+Sliding up and down changes the brightness on short lists and on "No books yet" too, and taps aren't missed when the handheld is busy.
+
+v1.16.1
+Questions are easier to read: the question is bold, and the details underneath are full size.
+KOReader Sync's questions say where your other device is and when, like "3 pages ahead, in Chapter 10 · Saved on Kobo 3 minutes ago".
+
+v1.16.0
+KOReader Sync no longer sends your place without asking: when you open a book, it asks whether to continue from your other device or send your place. Choose Off, Ask when opening or On in Settings → KOReader Sync → Automatic sync.
+When your place is already on the sync server, Sync with KOReader says so, and when it was sent.
+
+v1.15.0
+KOReader Sync can go one way when you want it to: Settings → KOReader Sync has Send my place (puts your place on the server) and Get my place from the server (goes to where your other device got to, asking first if that's going back).
+Sync with KOReader on the first page of Settings still works out which way to go by itself.
+
+v1.14.0
+KOReader Sync now finds your place from any KOReader or CrossPoint device, whichever way it matches books (by file name or by file contents), and sends yours so both kinds can find it.
+Sync messages tell you more: the chapter and percentage, and where your other device was.
+Books from Standard Ebooks no longer show little boxes next to dashes.
+
+v1.13.1
+KOReader Sync remembers a place you've already jumped to (or chose to stay away from), even after restarting, so it isn't offered again. A newer one from your other device still is.
+If you read on while offline, your place is sent the next time you open the book.
+
+v1.13.0
+The on-screen keyboard: shift now capitalizes just the next letter (press it twice for caps lock), and you can move around in what you've typed: tap the text, or press up to it and use left and right.
+Typing a server address, keys for https://, http://, www. and .com save a trip to the symbols.
+The keyboard's instructions now match each field, and logging out of KOReader Sync asks first.
+
+v1.12.0
+Settings is laid out around what you need while reading: your book (contents, bookmarks, find, jump) and how the page looks (brightness first, then text size, theme and font) on the first page; things you set once on the second.
+If you use KOReader Sync, "Sync with KOReader" is now on the first page of Settings.
+Night Theme is now called Night Mode.
+Your own sync server has a name, and you can change its address, rename it or delete it. The server list opens as its own page.
+Typing a password, tap the eye to see what you've typed. The shift key is now an arrow.
+
+v1.11.0
+Fourteen new themes, 25 in all. Dark: Dark Sepia, Gruvbox, Nord, Solarized Dark, Dracula, Catppuccin, Everforest, and Red Night, red on black for reading in bed without losing your night vision.
+Light: Gruvbox Light, Catppuccin Latte, Rosé Pine Dawn, Parchment, Sky (a pale blue many readers find easier than white), and Mint, the pale green page of the Kindle app.
+Books that draw a few special letters as tiny pictures now keep them inside the words, instead of each one breaking the line.
+
+v1.10.1
+Fixed a crash when tapping the My Books options card, and a damaged book or dictionary can no longer crash the app.
+Your place, bookmarks and settings are safe even when the SD card is full, and two copies of the same book keep separate highlight files.
+Quitting and closing Send Books no longer freeze while something is downloading or a phone is connected.
+Held the other way round, question cards and messages now appear on the touchscreen where you can tap them.
+Books look better: long web addresses and Chinese or Japanese text wrap properly, poems keep their blank lines, and plain text files read correctly.
+Find in Book carries on where it stopped, and many smaller fixes and speed-ups throughout.
+
+v1.10.0
+Hold it the other way round: in Settings → Reading & Device, set "Hold it with buttons" to "On the left" and everything turns around, for holding it with the buttons under your left hand.
+Held that way, the A, B, X and Y buttons work like a second D-pad: they turn pages while reading, and move and select in menus.
+
+v1.9.3
+Tap Theme in Settings to see every theme, with your book shown in each one before you choose.
+
+v1.9.2
+Drawings in books, like chapter numbers and ornaments, now sit on the page in the text's colour instead of in a white box, on every theme.
+
+v1.9.1
+KOReader Sync: "Sync this book now" goes to where your other device is, even when it's only a page or two ahead.
+
+v1.9.0
+KOReader Sync: carry your place in a book between eReaderDS and KOReader or CrossPoint (a phone, Kobo, Kindle, Xteink X4...). Set it up in Settings → KOReader Sync.
+When you open a book another device has read further, it asks if you want to jump there.
+The on-screen keyboard has capitals and symbols.
+
+v1.8.0
+Put it down and it saves the battery: after 10 minutes with nothing pressed, the screens dim, then turn off. Press any button or touch the screen to bring them back. Change the time, or turn it off, in Settings → Reading & Device.
+
+v1.7.0
+Your highlights and bookmarks are also saved as a file for each book, in the Highlights folder on your SD card, to read on a computer.
+Bookmarks and Highlights can show everything, just highlights or just bookmarks: press left or right, or tap the label at the top.
+
+v1.6.0
+Books are marked finished when you reach the last page. My Books shows which you're reading and which you've finished.
+Press Y on a book in My Books to mark it finished (or not), hide finished books, or delete it.
+Sorting by progress groups your books under Reading, Not Started and Finished.
+A new Series order puts each series together, in order: book 1, book 2, and so on.
+
+v1.5.0
+My Books finds books in folders inside the Ebook folder, so you can copy a whole Calibre library or keep your own folders.
+Books are listed by the title and author inside each book, not the file name, and sorting by author uses last names.
+Every screen is tidier: button hints look the same everywhere and sit on the touchscreen, and deleting anything asks the same way.
+My Books has its Get Books button beside the title, and shows more books at once.
+
+v1.4.0
+Lists scroll with a finger: slide up or down on My Books, Get books, Table of Contents, Bookmarks and Highlights, Find in book and Fonts. On the book page, sliding still changes the brightness.
+Table of Contents, Bookmarks and Highlights, and Find in book are now one list on the touchscreen. Tap an entry to see it in full on the top screen, and tap it again to go there.
+Table of Contents shows where each chapter is in the book, and where you are.
+Find in book shows the whole paragraph around each match.
+
+v1.3.1
+Standard Ebooks now has its whole collection: browse the newest books, or by subject, collection or author, or search.
+Big catalog pages load without freezing the screen.
+
+v1.3.0
+Send books from your phone or computer over Wi-Fi: in Get books, choose Send from your phone or computer, then scan the code or open the address it shows.
+Fonts can be sent the same way.
+
+v1.2.1
+In Settings, tap "Swipe for more options" to go to the next page.
+Tapping ‹ or › in Settings is more reliable.
+If your chosen font is removed from the SD card, the book switches to Crimson Pro.
+Small fixes to make the app steadier.
+
+v1.2.0
+Crimson Pro is built in, and is the font new readers start with.
+The Fonts page has its Get more fonts button beside the title.
+Get more fonts is in alphabetical order, and can show just serif or sans-serif fonts.
+
+v1.1.0
+Settings has bigger, easier-to-tap rows on two pages: swipe for more. Tap ‹ or › to change a value.
+Contents is now Table of Contents, and Library is now My Books.
+Bookmark this page shows which page it means.
+Larger text on the Help pages.
+
+v1.0.0
+eReaderDS 1.0! Thank you to everyone who tried the test versions.
+eReaderDS has a new home: github.com/casualducko/eReaderDS.
+
+v0.3.32
+Small fixes: uses less memory when trying out fonts, and handles books with a damaged chapter file.
+
+v0.3.31
+Get more fonts: 14 free reading fonts to download, from Alegreya to Source Sans. Tap + Get more fonts at the top of the font list, or press Y.
+Clearer steps for installing on ROCKNIX, in the readme that comes with eReaderDS.
+
+v0.3.30
+Get books has Standard Ebooks: beautifully typeset classics. Browse the newest releases or search the whole collection.
+eReaderDS is now open source under the MIT License.
+
+v0.3.29
+Pages sit in the middle of each screen, with the same margin on both sides.
+Deleting a bookmark or highlight asks first.
+B always opens Settings while reading; the "Back to" line after a jump is gone.
+
+v0.3.28
+Highlights: press Y, then Select at the first word and again at the last. They're listed with your bookmarks in Settings → Bookmarks and highlights.
+Help explains how to highlight.
+
+v0.3.27
+Pages and time left in a chapter are right even when the book splits a chapter into several parts.
+If eReaderDS ever runs into a problem, it keeps your place and lets you report it from your phone: scan a code and the details are filled in for you.
+Report a problem any time in Settings → About eReaderDS.
+
+v0.3.26
+Settings are easier to find: Night theme sits next to Theme, reading options are under Reading & device, and What's new, updates and credits are under About eReaderDS.
+Picking a night theme previews it on the touchscreen.
+The search keyboard's bottom keys are tidier and easier to tap.
+A shorter Help page.
+
+v0.3.25
+Night theme: switch to a darker theme automatically in the evening. Set it up in Settings → Page turns & device.
+The Night theme is now called Midnight.
+The clock shows the right time on ROCKNIX.
+
+v0.3.24
+Future updates install much faster: only the parts that changed are saved to your SD card.
+
+v0.3.23
+A little quicker to start with the Sepia, Paper and other themes.
+
+v0.3.22
+eReaderDS starts faster, and shows an opening screen while your book loads.
+
+v0.3.21
+Installing an update no longer seems to freeze at 100%: the screen shows when it's saving to the SD card.
+
+v0.3.20
+Coming from an older version? You now get the note offering to show what's new.
+
+v0.3.19
+Behind-the-scenes fixes: less memory used after searching a book, a tidier library screen when an update is waiting, and more dependable updates.
+
+v0.3.18
+Check for updates is back in one place, Settings → Page turns & device. The extra button on the About page is gone.
+
+v0.3.17
+Skip an update you don't want: choose Skip this version on the update screen. You'll still hear about the next one.
+Check for updates is on the About page too, so a skipped version is easy to find again.
+
+v0.3.16
+Before you update, you can read what's new in plain words, for every version you've missed.
+Updates handle Wi-Fi trouble gracefully: a clear message and a Try again button, and nothing half-finished left behind.
+
+v0.3.15
+Prefer not to hear about new versions? Turn off Update notices in Settings → Page turns & device. You can still check for updates yourself.
+
+v0.3.14
+The version number in Settings is easier to read.
+
+v0.3.13
+Tapping anywhere else closes the update message, instead of turning the page by accident.
+
+v0.3.12
+Swipe to turn the pages of What's new.
+The newest version's notes stand out, so you can see what just changed.
+
+v0.3.11
+What's new: see what changed in each version, in Settings → Page turns & device.
+After an update, a note offers to show you what's new.
+Messages now match your theme instead of appearing in a black box.
+
+v0.3.10
+Tap the "Update available" message to go straight to the update.
+Settings shows Update in bold while a new version is waiting.
+
+v0.3.9
+Updates over Wi-Fi: eReaderDS tells you when a new version is out and installs it for you. Your books and reading progress stay put.
+The library and Get books lists are on the touchscreen now: tap a book once to see it, tap again to open it.
+A new font page shows every font with a sample page, and can show just serif or sans-serif fonts.
+Seven new fonts: EB Garamond, Lora, Merriweather, PT Serif, Spectral, Vollkorn and Andika.
+Project Gutenberg is fast again, and no longer lists links that go nowhere.
+Find in book results are easier to scan.
+
+v0.3.8
+Find in book: search for any word or phrase and jump straight to it.
+Search Project Gutenberg or your Calibre library by title or author.
+A touchscreen keyboard for both, or use the D-pad.
+
+v0.3.7
+More reliable on ROCKNIX.
+Help matches your Tap setting.
+
+v0.3.6
+Tap a chapter in Contents, or a bookmark, to jump to it.
+New readers start at a comfortable brightness.
+
+v0.3.5
+The menu icon puts itself in place on the stock firmware.
+
+v0.3.4
+A Help page with all the buttons and touch gestures.
+Clearer messages about where your books go.
+
+v0.3.3
+A new icon in the Ports menu.
+Book covers stay in color while you browse, even on the E-ink theme.
+Friendlier settings for new readers: Sepia, bigger text and a clock.
+
+v0.3.2
+eReaderDS runs on ROCKNIX too.
+The clock shows the right time.
+
+v0.3.1
+Pinch to make the text bigger or smaller.
+Tap the top edge to hide or show the status bars.
+
+v0.3.0
+Download books over Wi-Fi from Project Gutenberg or your own Calibre library.
+Look up words, read footnotes, bookmark pages and jump anywhere in a book.

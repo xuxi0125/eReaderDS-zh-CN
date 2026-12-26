@@ -1,0 +1,19 @@
+{
+  "asset": "eReaderDS-zh-v1.28.1.1.zip",
+  "size": 39197593,
+  "sha256": "c3bb56b0258e8ca6e8de06cd05e715fd396e91315aa43b8daa3bca478208ada8",
+  "upstream_base_zip_sha256": "1b030cc0122f91483a85d0ecdc880a276204c852b9ed76eb46e80dc97a7adeac",
+  "changed_from_upstream": [
+    "Ports/eReaderDS/README.txt",
+    "Ports/eReaderDS/app/version.lua",
+    "Ports/eReaderDS/app/main.lua"
+  ],
+  "added": [
+    "Ports/eReaderDS/app/i18n_zh.lua",
+    "Ports/eReaderDS/app/i18n_zh_data.lua",
+    "Ports/eReaderDS/app/ui-cjk.otf",
+    "Ports/eReaderDS/LICENSES/NotoSansCJK-OFL.txt",
+    "Ports/eReaderDS/LICENSES/eReaderDS-zh-CN-NOTICE.txt"
+  ],
+  "entries": 169
+}
