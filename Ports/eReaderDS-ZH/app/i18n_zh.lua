@@ -119,6 +119,20 @@ function M.translate(text)
     return text
 end
 
+-- 空书库说明包含本机书籍目录，整句翻译，避免翻译路径或拼接碎片。
+function M.library_empty(folder, where)
+    local places = {
+        ["in the Files app (On My iPhone, eReaderDS)"] = "位于“文件”App（我的 iPhone ▸ eReaderDS）",
+        ["on the phone's storage"] = "位于手机存储中",
+        ["on the handheld's storage"] = "位于掌机存储中",
+        ["on your SD card"] = "位于 SD 卡上",
+    }
+    where = where and places[where] or where
+    return "将 .epub、.cbz 或 .txt 文件放进 " .. folder .. " 文件夹"
+        .. (where and ("，" .. where) or "")
+        .. "（可以放在其中的子文件夹里），或轻触「获取书籍」下载一些，也可以从手机或电脑发送过来。"
+end
+
 function M.install()
     if installed then return end
     installed = true

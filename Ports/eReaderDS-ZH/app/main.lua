@@ -6094,8 +6094,7 @@ local function draw_library(side)
         love.graphics.setFont(ui.font)
         color(th.dim)
         local folder, where = Store.books_folder()
-        love.graphics.printf("Copy .epub, .cbz or .txt files into the " .. folder .. " folder"
-            .. (where and (" " .. where) or "") .. " (folders inside it are fine), or tap Get Books to download some or send them from a phone or computer.", x, 180, w, "left")
+        love.graphics.printf(require("i18n_zh").library_empty(folder, where), x, 180, w, "left")
         love.graphics.setFont(ui.small)
         if not require("android").phone then app.hints(x, nil, { "Anbernic button", "quit" }) end
         love.graphics.printf("v" .. VERSION, x, PAGE_H - 70, w, "right")
@@ -7121,7 +7120,9 @@ function app.button(bx, by, bw, bh, label, key, style)
         color(style == "strong" and th.fg or style == "plain" and th.bg or th.sel)
         love.graphics.rectangle("fill", bx, by, bw, bh, bh / 2, bh / 2)
     end
-    local k = key and ("   " .. app.key(key)) or ""
+    local keylabel = key and app.key(key)
+    if keylabel then keylabel = require("i18n_zh").translate(keylabel) end
+    local k = keylabel and ("   " .. keylabel) or ""
     local lx = bx + (bw - ui.font:getWidth(label) - ui.small:getWidth(k)) / 2
     local ly = centered_y(ui.font, UI_SIZE, by, bh)
     love.graphics.setFont(ui.font)

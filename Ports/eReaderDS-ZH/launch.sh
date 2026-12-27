@@ -1,6 +1,6 @@
 #!/bin/bash
 # eReaderDS for RG DS Plus: two-page ebook reader, hold the device sideways.
-# Runs on the stock firmware (Ports/eReaderDS), on ROCKNIX (roms/ports) and on BananaOS (roms/ports).
+# Runs on the stock firmware (Ports/eReaderDS-ZH), on ROCKNIX (roms/ports) and on BananaOS (roms/ports).
 set -u
 T0=$(cut -d" " -f1 /proc/uptime 2>/dev/null)     # for the log: how long starting takes
 APP_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P) || exit 1
@@ -35,10 +35,10 @@ if [ "${1:-}" = "--menu-icon" ]; then
     for attempt in 1 2 3; do
         sleep 2
         curl -s -m 10 -X POST $ES/addgames/ports -d "<?xml version=\"1.0\"?><gameList><game>\
-<path>$PORTS/eReaderDS.sh</path><image>$PORTS/images/eReaderDS-image.png</image>\
+<path>$PORTS/eReaderDS-ZH.sh</path><image>$PORTS/images/eReaderDS-ZH-image.png</image>\
 </game></gameList>" >/dev/null
         sleep 1
-        grep -qs 'eReaderDS-image.png' "$PORTS/gamelist.xml" && break
+        grep -qs 'eReaderDS-ZH-image.png' "$PORTS/gamelist.xml" && break
     done
     exit 0
 fi
@@ -54,15 +54,15 @@ apply_delta() {
     local U="$APP_DIR/.delta" PORTS rel
     PORTS=$(dirname "$APP_DIR")
     [ -f "$U/READY" ] || return 1
-    if [ -d "$U/eReaderDS" ]; then
+    if [ -d "$U/eReaderDS-ZH" ]; then
         # The list first, then the moves (not moving files out of the folder
         # find is still reading).
         local files
-        mapfile -t files < <(cd "$U/eReaderDS" && find . -type f)
+        mapfile -t files < <(cd "$U/eReaderDS-ZH" && find . -type f)
         for rel in "${files[@]}"; do
             rel=${rel#./}
             [ "$rel" = launch.sh ] && continue
-            mkdir -p "$APP_DIR/$(dirname "$rel")" && mv -f "$U/eReaderDS/$rel" "$APP_DIR/$rel" || return 1
+            mkdir -p "$APP_DIR/$(dirname "$rel")" && mv -f "$U/eReaderDS-ZH/$rel" "$APP_DIR/$rel" || return 1
         done
     fi
     if [ -f "$U/DELETE" ]; then
@@ -70,14 +70,14 @@ apply_delta() {
             case "$rel" in *..*) ;; app/?*) rm -f "$APP_DIR/$rel" ;; esac
         done < "$U/DELETE"
     fi
-    if [ -f "$U/eReaderDS.sh" ]; then mv -f "$U/eReaderDS.sh" "$PORTS/eReaderDS.sh" || return 1; fi
-    if [ -f "$U/Imgs/eReaderDS.png" ] && [ -d "$PORTS/Imgs" ]; then
-        mv -f "$U/Imgs/eReaderDS.png" "$PORTS/Imgs/eReaderDS.png" || return 1
+    if [ -f "$U/eReaderDS-ZH.sh" ]; then mv -f "$U/eReaderDS-ZH.sh" "$PORTS/eReaderDS-ZH.sh" || return 1; fi
+    if [ -f "$U/Imgs/eReaderDS-ZH.png" ] && [ -d "$PORTS/Imgs" ]; then
+        mv -f "$U/Imgs/eReaderDS-ZH.png" "$PORTS/Imgs/eReaderDS-ZH.png" || return 1
     fi
-    chmod +x "$PORTS/eReaderDS.sh" "$APP_DIR/runtime/love.aarch64" 2>/dev/null
-    if [ -f "$U/eReaderDS/launch.sh" ]; then
-        chmod +x "$U/eReaderDS/launch.sh" 2>/dev/null
-        mv -f "$U/eReaderDS/launch.sh" "$APP_DIR/launch.sh" || return 1
+    chmod +x "$PORTS/eReaderDS-ZH.sh" "$APP_DIR/runtime/love.aarch64" 2>/dev/null
+    if [ -f "$U/eReaderDS-ZH/launch.sh" ]; then
+        chmod +x "$U/eReaderDS-ZH/launch.sh" 2>/dev/null
+        mv -f "$U/eReaderDS-ZH/launch.sh" "$APP_DIR/launch.sh" || return 1
     fi
     sync
     rm -rf "$U"
@@ -89,16 +89,16 @@ apply_delta() {
 apply_update() {
     local U="$APP_DIR/.update" PORTS
     PORTS=$(dirname "$APP_DIR")
-    [ -f "$U/READY" ] && [ -f "$U/eReaderDS/app/main.lua" ] && [ -f "$U/eReaderDS/launch.sh" ] || return 1
+    [ -f "$U/READY" ] && [ -f "$U/eReaderDS-ZH/app/main.lua" ] && [ -f "$U/eReaderDS-ZH/launch.sh" ] || return 1
     rm -rf "$APP_DIR/app.old"
     mv "$APP_DIR/app" "$APP_DIR/app.old" || return 1
-    if ! mv "$U/eReaderDS/app" "$APP_DIR/app"; then mv "$APP_DIR/app.old" "$APP_DIR/app"; return 1; fi
+    if ! mv "$U/eReaderDS-ZH/app" "$APP_DIR/app"; then mv "$APP_DIR/app.old" "$APP_DIR/app"; return 1; fi
     rm -rf "$APP_DIR/app.old"
-    mv "$U/eReaderDS/launch.sh" "$APP_DIR/launch.sh.new"
-    cp -R "$U/eReaderDS/." "$APP_DIR/" 2>/dev/null            # runtime, icon, notes, licences
-    [ -f "$U/eReaderDS.sh" ] && cp "$U/eReaderDS.sh" "$PORTS/eReaderDS.sh.new" && mv -f "$PORTS/eReaderDS.sh.new" "$PORTS/eReaderDS.sh"
-    [ -d "$PORTS/Imgs" ] && [ -f "$U/Imgs/eReaderDS.png" ] && cp "$U/Imgs/eReaderDS.png" "$PORTS/Imgs/eReaderDS.png"
-    chmod +x "$APP_DIR/launch.sh.new" "$PORTS/eReaderDS.sh" "$APP_DIR/runtime/love.aarch64" 2>/dev/null
+    mv "$U/eReaderDS-ZH/launch.sh" "$APP_DIR/launch.sh.new"
+    cp -R "$U/eReaderDS-ZH/." "$APP_DIR/" 2>/dev/null            # runtime, icon, notes, licences
+    [ -f "$U/eReaderDS-ZH.sh" ] && cp "$U/eReaderDS-ZH.sh" "$PORTS/eReaderDS-ZH.sh.new" && mv -f "$PORTS/eReaderDS-ZH.sh.new" "$PORTS/eReaderDS-ZH.sh"
+    [ -d "$PORTS/Imgs" ] && [ -f "$U/Imgs/eReaderDS-ZH.png" ] && cp "$U/Imgs/eReaderDS-ZH.png" "$PORTS/Imgs/eReaderDS-ZH.png"
+    chmod +x "$APP_DIR/launch.sh.new" "$PORTS/eReaderDS-ZH.sh" "$APP_DIR/runtime/love.aarch64" 2>/dev/null
     mv -f "$APP_DIR/launch.sh.new" "$APP_DIR/launch.sh"
     rm -rf "$U"
     sync
@@ -189,14 +189,14 @@ fi
 # copied). The menu restarts when a port exits, so it shows on the way out.
 if [ -z "$ROCKNIX" ] && [ -z "$BANANA" ] && [ -d /mnt/mmc ] && [ -f "$APP_DIR/icon.png" ]; then
     IMGS="$(dirname "$APP_DIR")/Imgs"
-    [ -f "$IMGS/eReaderDS.png" ] || { mkdir -p "$IMGS" && cp "$APP_DIR/icon.png" "$IMGS/eReaderDS.png"; } 2>/dev/null
+    [ -f "$IMGS/eReaderDS-ZH.png" ] || { mkdir -p "$IMGS" && cp "$APP_DIR/icon.png" "$IMGS/eReaderDS-ZH.png"; } 2>/dev/null
 fi
 # BananaOS: its menu shows roms/ports/media/box/<script name>.png beside a port, not Imgs or icon.png. Put the
 # icon there if it's missing (it shows when the menu comes back).
 # (Not for a Store install, which lives under /data/store/apps and has its own tile.)
 if [ -n "$BANANA" ] && [ -f "$APP_DIR/icon.png" ] && [ "$(basename "$(dirname "$APP_DIR")")" = ports ]; then
     BOX="$(dirname "$APP_DIR")/media/box"
-    [ -f "$BOX/eReaderDS.png" ] || { mkdir -p "$BOX" && cp "$APP_DIR/icon.png" "$BOX/eReaderDS.png"; } 2>/dev/null
+    [ -f "$BOX/eReaderDS-ZH.png" ] || { mkdir -p "$BOX" && cp "$APP_DIR/icon.png" "$BOX/eReaderDS-ZH.png"; } 2>/dev/null
 fi
 exec > "$APP_DIR/log.txt" 2>&1
 printf '[launch] %s (uptime %s)\n' "$(date -Iseconds 2>/dev/null || date)" "${T0:-?}"
@@ -276,9 +276,9 @@ if [ -n "$ROCKNIX" ] && command -v swaymsg >/dev/null; then
     PORTS=$(dirname "$APP_DIR")
     if [ -f "$APP_DIR/icon.png" ]; then
         mkdir -p "$PORTS/images"
-        cmp -s "$APP_DIR/icon.png" "$PORTS/images/eReaderDS-image.png" ||
-            cp "$APP_DIR/icon.png" "$PORTS/images/eReaderDS-image.png"
-        grep -qs 'eReaderDS-image.png' "$PORTS/gamelist.xml" ||
+        cmp -s "$APP_DIR/icon.png" "$PORTS/images/eReaderDS-ZH-image.png" ||
+            cp "$APP_DIR/icon.png" "$PORTS/images/eReaderDS-ZH-image.png"
+        grep -qs 'eReaderDS-ZH-image.png' "$PORTS/gamelist.xml" ||
             setsid /bin/bash "$APP_DIR/launch.sh" --menu-icon </dev/null >/dev/null 2>&1 &
     fi
 else
